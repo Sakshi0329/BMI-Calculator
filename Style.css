@@ -1,0 +1,119 @@
+ body {
+    margin: 0;
+    background: linear-gradient(to right, #6a11cb, #2575fc); /* Purple to Blue */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    max-width: 420px;
+    width: 90%;
+    text-align: center;
+    border: 2px solid #dcdcdc;
+}
+
+.title {
+    font-size: 30px;
+    color: #4a00e0;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin: 15px 0;
+    text-align: left;
+}
+
+.input-group label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+.input-group input {
+    width: 90%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    transition: 0.3s;
+    background-color: #f7f9fc;
+}
+
+.input-group input:focus {
+    border-color: #6a11cb;
+    outline: none;
+    background-color: #eef2ff;
+}
+
+.btns {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btns button {
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btns button:first-child {
+    background-color: #00b894; /* Teal */
+    color: white;
+}
+
+.btns button:first-child:hover {
+    background-color: #019875;
+}
+
+.reloadBtn {
+    background-color: #e0e0e0;
+    color: #444;
+}
+
+.reloadBtn:hover {
+    background-color: #cccccc;
+}
+
+.result {
+    margin-top: 30px;
+}
+
+.result .bmi {
+    font-size: 22px;
+    color: #6a11cb;
+    font-weight: bold;
+}
+
+.result .message {
+    font-size: 18px;
+    color: #2d3436;
+}
+
+/* Responsive styling */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 15px;
+    }
+
+    .title {
+        font-size: 26px;
+    }
+
+    .btns {
+        flex-direction: column;
+    }
+}
