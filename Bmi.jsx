@@ -11,8 +11,6 @@ export const Bmi = () => {
         const { name, value } = event.target;
         if (name === 'Weight') setWeight(value);
         if (name === 'Height') setHeight(value);
-        
-
     };
     const calculate = () => {
         //Formula BMI=weight/m*m
