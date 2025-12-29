@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import "./Style.css";
+import './App.css'
 
 export const Bmi = () => {
     const [weight, setWeight] = useState('');
